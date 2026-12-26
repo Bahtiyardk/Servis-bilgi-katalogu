@@ -1,1 +1,0 @@
-# Servis-bilgi-katalogu
